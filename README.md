@@ -1,32 +1,34 @@
 # Hitesh — Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
-
----
+B.Tech CSE (AI & ML) Student | K.R. Mangalam University, Gurugram  
+Expected Graduation: 2030
 
 ## Repository Index
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/Hitesh2347/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/Hitesh2347/developer-portfolio) | This portfolio index | Markdown | Active |
-
----
+| Repository | Description | Tech Stack |
+|---|---|---|
+| [developer-portfolio](https://github.com/Hitesh2347/developer-portfolio) | Beginner Developer Ecosystem Portfolio | Linux, Python, Bash, Git, HTML, CSS |
+| [cse103-lab-LAB3](https://github.com/Hitesh2347/cse103-lab-LAB3) | University lab work and API interaction | Git, Python, Bash |
 
 ## Current Skills
+- Python — Beginner
+- Linux and Bash — Beginner
+- Git and GitHub — Beginner
+- REST APIs and JSON — Beginner
+- HTML and CSS — Beginner
 
-Python [█████░░░░░] 50%
-
-Linux / Bash [████░░░░░░] 40%
-
-Git / GitHub [█████░░░░░] 50%
-
----
+## Project Sections
+1. Q1 — Linux Commands
+2. Q2 — Shell Scripting
+3. Q3 — API Interaction and GitHub
+4. Q4 — Developer Portfolio and Resume
 
 ## Learning Roadmap
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md).
 
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
+## Screenshots
+Evidence for Q1, Q2, Q3 and Q4 is available in the `Screenshots` directory.
 
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Contact
+Email: hiteshdayma452@gmail.com  
+GitHub: https://github.com/Hitesh2347
