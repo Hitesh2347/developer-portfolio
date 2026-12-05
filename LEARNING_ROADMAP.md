@@ -1,59 +1,81 @@
-# Learning Roadmap | B.Tech CSE | K.R. Mangalam University
+# Learning Roadmap | B.Tech CSE (AI & ML)
+**University:** K.R. Mangalam University, Gurugram
+**Expected Graduation:** 2030
 
 ## Starting Point
-| Skill | Level (1-4) |
-|-------|-------------|
-| Python | 2 |
-| Linux / Bash | 1 |
-| Git / GitHub | 2 |
-| DSA | 1 |
-| Databases | 1 |
-| Web Dev | 1 |
+| Skill | Current Level |
+|---|---|
+| Python | Beginner |
+| Linux / Bash | Beginner |
+| Git / GitHub | Beginner |
+| DSA | Beginner |
+| Databases | Beginner |
+| Web Development | Beginner |
 
-*Chosen Track (Sem 5):* Track B, Data Science & AI/ML
+## Semester 1: Foundations — In Progress
 
-## Semester 1: Foundations
-- *University subjects:* (list your actual subjects, e.g. CSE103 etc.)
-- *Core skills:* Python basics, Linux terminal, Git/GitHub, binary systems
-- *Projects:* CSE103 lab portfolio, GitHub profile README
-- *Certification:* HackerRank Python (Basic)
-- *Platforms:* HackerRank (30+ problems), freeCodeCamp
-- *Weekly habit:* 2-3 hours self-study beyond lab hours
+### University Subjects
+1. Probability, Statistics & Linear Algebra
+2. Programming for Problem Solving Using Python
+3. Web Dev I (HTML, CSS, JS Basics)
+4. Basics of Electronics & Digital Logic Design
+5. CS Fundamentals & Career Pathways
+6. Maker Lab: Tinkering with Technology
 
-## Semester 2: Core Computer Science
-- *University subjects:* ...
-- *Core skills:* Data structures, Python OOP, C++ basics
-- *Project:* DSA repo with 5 structures from scratch
-- *Certification:* NPTEL Python (if offered)
-- *Platforms:* LeetCode Easy (50), GeeksForGeeks
+### Core Skills
+- Python programming fundamentals
+- Linux terminal and Bash scripting
+- Git and GitHub
+- HTML, CSS and JavaScript basics
+- API interaction and JSON
 
-## Semester 3: Intermediate
-(same format: DBMS, networks, OS, web basics, Student Record System, Google IT Support)
+### Projects
+- Beginner Developer Ecosystem Portfolio
+- Linux and Shell Scripting exercises
+- REST API interaction using Python
 
-## Semester 4: Intermediate-Advanced
-(same format: Flask/Django, REST APIs, DAA, full-stack mini project, AWS Cloud Practitioner)
+### Learning Goals
+- Improve Python programming skills
+- Practice Linux commands and shell scripts
+- Maintain GitHub repositories
+- Complete university lab projects
 
-## Semester 5: Specialisation (Track B)
-- *Skills:* NumPy, Pandas, Scikit-learn, Kaggle, Jupyter
-- *Projects:* 2 specialisation projects with demo and docs
-- *Internship:* 2-month summer internship
-- *Certification:* TensorFlow Developer Certificate
+## Semester 2: Core Computer Science — Planned
+- Data Structures and Algorithms
+- Python OOP and C++ basics
+- Build a DSA project
+- Practice coding problems
+
+## Semester 3: Intermediate — Planned
+- Database Management Systems
+- Computer Networks
+- Operating Systems
+- Web development fundamentals
+- Build a Student Record System
+
+## Semester 4: Intermediate-Advanced — Planned
+- Flask or Django
+- REST APIs
+- Design and Analysis of Algorithms
+- Build a full-stack mini project
+
+## Semester 5: Specialisation — Data Science & AI/ML
+- NumPy, Pandas and Scikit-learn
+- Kaggle and Jupyter Notebook
+- Build two AI/ML projects
+- Explore internship opportunities
 
 ## Semester 6: Industry Ready
-- Capstone team project, 2-page resume, 5+ pinned repos, 300+ LinkedIn connections
-- LeetCode 100+ problems, mock interviews
-- *Goal:* Placement offer before graduation
+- Complete a capstone team project
+- Improve resume and GitHub portfolio
+- Practice LeetCode and mock interviews
+- Prepare for placement opportunities
 
-## Milestones
-- End of Sem 1: GitHub profile live, HackerRank cert, 1 lab repo
-- End of Sem 2: 50 LeetCode Easy, 1 DSA project
-- (continue through Sem 6)
+## Monthly Targets — Semester 1
+1. Practice Python programming regularly.
+2. Solve beginner coding problems.
+3. Complete university lab exercises.
+4. Improve GitHub portfolio and documentation.
 
-## Personal Additions
-- *Project I'm excited about:* (e.g. a study-planner app, a crop-price predictor)
-- *Monthly targets (this semester):*
-  1. Month 1: Solve 10 HackerRank problems, create GitHub profile README
-  2. Month 2: Solve 20 more problems, finish 2 lab programs in the repo
-  3. Month 3: Earn HackerRank Python Basic cert, finish the lab portfolio
-- *Mentor:* (name of a faculty member or senior)
-
+## Long-Term Goal
+Become a skilled software developer with a strong foundation in Computer Science, programming and Artificial Intelligence & Machine Learning.
